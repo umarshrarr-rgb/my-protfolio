@@ -1,0 +1,1 @@
+(()=>{'use strict';document.querySelectorAll('.skill-chips span').forEach((chip,i)=>{chip.style.setProperty('--chip-index',i);chip.addEventListener('pointerenter',()=>chip.classList.add('chip-active'));chip.addEventListener('pointerleave',()=>chip.classList.remove('chip-active'))})})();

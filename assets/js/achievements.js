@@ -1,0 +1,1 @@
+(()=>{'use strict';const cards=[...document.querySelectorAll('.award-card')];cards.forEach(card=>{card.addEventListener('pointerenter',()=>{cards.forEach(other=>other.classList.remove('award-focus'));card.classList.add('award-focus')});card.addEventListener('pointerleave',()=>card.classList.remove('award-focus'))})})();

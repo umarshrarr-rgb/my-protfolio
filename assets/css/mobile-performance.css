@@ -1,0 +1,22 @@
+/* MOBILE PERFORMANCE LAYER: preserves desktop styling and reduces expensive phone rendering. */
+@media (max-width: 768px), (pointer: coarse) {
+  html { scroll-behavior: auto; }
+  body::after { display: none; }
+  .ambient, .grain, .cursor-glow { display: none !important; }
+  .site-header, .nav-links, .project-card, .award-card, .skill-panel,
+  .about-highlight, .contact-panel, .contact-links a {
+    -webkit-backdrop-filter: none !important; backdrop-filter: none !important;
+  }
+  .site-header { box-shadow: 0 5px 18px rgba(0,0,0,.10); }
+  .hero-content > *, .hero-art { animation: none !important; opacity: 1; filter: none !important; transform: none !important; }
+  .kinetic-text { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+  .reveal { opacity: 1 !important; transform: none !important; filter: none !important; transition: none !important; }
+  .project-card::after, .award-card::after, .contact-links a::after { display: none !important; }
+  .project-card, .award-card, .skill-panel, .about-highlight,
+  .contact-panel, .timeline-card, .achievement-card {
+    box-shadow: 0 5px 16px rgba(0,0,0,.08) !important; transform: none !important;
+  }
+  .intro-scanline { display: none !important; }
+  .intro-field { opacity: .55; }
+}
+@media (max-width: 420px) { .container { width: min(var(--max), calc(100% - 36px)); } }
